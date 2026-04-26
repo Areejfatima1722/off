@@ -8,7 +8,7 @@ export default function Page() {
     "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da";
 
   return (
-    <div className="bg-white text-gray-800 min-h-screen">
+    <div className="bg-white text-black-800 min-h-screen">
       <nav className="flex justify-between p-4 bg-orange-500 text-white">
         <h1>Shop</h1>
         <div className="space-x-4">
@@ -36,7 +36,7 @@ export default function Page() {
 
       {page === "contact" && (
         <div className="p-6 text-center">
-          <p>support@shop.com</p>
+          <p>af172256@gmail.com</p>
         </div>
       )}
 
